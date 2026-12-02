@@ -1,0 +1,949 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/workspaces/animasi-hyperframes/video-1/compositions/scene-one.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/workspaces/animasi-hyperframes/video-1/compositions/scene-three.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 9 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/workspaces/animasi-hyperframes/video-1/compositions/scene-two.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 4
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 6,
+    "warningCount": 10,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clipped_text",
+        "severity": "error",
+        "time": 0.833,
+        "selector": "#s1-line-one",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 142,
+          "top": 470,
+          "right": 938,
+          "bottom": 579.75,
+          "width": 796,
+          "height": 109.75
+        },
+        "text": "3 Kebiasaan",
+        "fixHint": "Text is 796px x 110px inside 796px x 110px and overflows by up to 4px; increase the text box height to at least ~114px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 4
+        },
+        "dataAttributes": {
+          "data-var-text": "lineOne"
+        },
+        "sourceFile": "compositions/scene-one.html",
+        "bbox": {
+          "x": 142,
+          "y": 470,
+          "width": 796,
+          "height": 109.75
+        },
+        "firstSeen": 0.833,
+        "lastSeen": 4.167,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.833,
+          2.5,
+          4.167
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "error",
+        "time": 0.833,
+        "selector": "#s1-line-two",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 142,
+          "top": 579.79,
+          "right": 938,
+          "bottom": 689.54,
+          "width": 796,
+          "height": 109.75
+        },
+        "text": "Kecil yang",
+        "fixHint": "Text is 796px x 110px inside 796px x 110px and overflows by up to 4px; increase the text box height to at least ~114px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 4
+        },
+        "dataAttributes": {
+          "data-var-text": "lineTwo"
+        },
+        "sourceFile": "compositions/scene-one.html",
+        "bbox": {
+          "x": 142,
+          "y": 579.79,
+          "width": 796,
+          "height": 109.75
+        },
+        "firstSeen": 0.833,
+        "lastSeen": 4.167,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.833,
+          2.5,
+          4.167
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "error",
+        "time": 0.833,
+        "selector": "#s1-line-three",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 142,
+          "top": 692.41,
+          "right": 938,
+          "bottom": 802.16,
+          "width": 796,
+          "height": 109.75
+        },
+        "text": "Mengubah",
+        "fixHint": "Text is 796px x 110px inside 796px x 110px and overflows by up to 4px; increase the text box height to at least ~114px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 4
+        },
+        "dataAttributes": {
+          "data-var-text": "lineThree"
+        },
+        "sourceFile": "compositions/scene-one.html",
+        "bbox": {
+          "x": 142,
+          "y": 692.41,
+          "width": 796,
+          "height": 109.75
+        },
+        "firstSeen": 0.833,
+        "lastSeen": 4.167,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.833,
+          2.5,
+          4.167
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "error",
+        "time": 0.833,
+        "selector": "#s1-line-four",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 142,
+          "top": 826.73,
+          "right": 938,
+          "bottom": 936.48,
+          "width": 796,
+          "height": 109.75
+        },
+        "text": "Fokusmu",
+        "fixHint": "Text is 796px x 110px inside 796px x 110px and overflows by up to 4px; increase the text box height to at least ~114px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 4
+        },
+        "dataAttributes": {
+          "data-var-text": "lineFour"
+        },
+        "sourceFile": "compositions/scene-one.html",
+        "bbox": {
+          "x": 142,
+          "y": 826.73,
+          "width": 796,
+          "height": 109.75
+        },
+        "firstSeen": 0.833,
+        "lastSeen": 4.167,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.833,
+          2.5,
+          4.167
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "error",
+        "time": 10.833,
+        "selector": "#s3-line-one",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 142,
+          "top": 582.63,
+          "right": 938,
+          "bottom": 682.07,
+          "width": 796,
+          "height": 99.44
+        },
+        "text": "Mulai dari satu",
+        "fixHint": "Text is 796px x 99px inside 796px x 99px and overflows by up to 3px; increase the text box height to at least ~102px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 3
+        },
+        "dataAttributes": {
+          "data-var-text": "closingLineOne"
+        },
+        "sourceFile": "compositions/scene-three.html",
+        "bbox": {
+          "x": 142,
+          "y": 582.63,
+          "width": 796,
+          "height": 99.44
+        },
+        "firstSeen": 10.833,
+        "lastSeen": 14.167,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          10.833,
+          12.5,
+          14.167
+        ]
+      },
+      {
+        "code": "clipped_text",
+        "severity": "error",
+        "time": 10.833,
+        "selector": "#s3-line-two",
+        "message": "Text content is clipped by its own box.",
+        "rect": {
+          "left": 142,
+          "top": 693.85,
+          "right": 938,
+          "bottom": 793.28,
+          "width": 796,
+          "height": 99.44
+        },
+        "text": "langkah hari ini",
+        "fixHint": "Text is 796px x 99px inside 796px x 99px and overflows by up to 3px; increase the text box height to at least ~102px, or allow wrapping with max-width/fitTextFontSize.",
+        "overflow": {
+          "bottom": 3
+        },
+        "dataAttributes": {
+          "data-var-text": "closingLineTwo"
+        },
+        "sourceFile": "compositions/scene-three.html",
+        "bbox": {
+          "x": 142,
+          "y": 693.85,
+          "width": 796,
+          "height": 99.44
+        },
+        "firstSeen": 10.833,
+        "lastSeen": 14.167,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          10.833,
+          12.5,
+          14.167
+        ]
+      },
+      {
+        "selector": "div.s1-meta > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-one.html",
+        "bbox": {
+          "x": 674.31,
+          "y": 354,
+          "width": 263.69,
+          "height": 26
+        },
+        "time": 0.833,
+        "rect": {
+          "left": 674.31,
+          "top": 354,
+          "right": 938,
+          "bottom": 380,
+          "width": 263.69,
+          "height": 26
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "KEBIASAAN HARIAN",
+        "message": "<span> \"KEBIASAAN HARIAN\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.833,
+        "lastSeen": 4.167,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.833,
+          2.5,
+          4.167
+        ]
+      },
+      {
+        "selector": "div.s1-foot > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-one.html",
+        "bbox": {
+          "x": 838.88,
+          "y": 1176,
+          "width": 99.12,
+          "height": 26
+        },
+        "time": 2.5,
+        "rect": {
+          "left": 838.88,
+          "top": 1176,
+          "right": 938,
+          "bottom": 1202,
+          "width": 99.12,
+          "height": 26
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "01 — 03",
+        "message": "<span> \"01 — 03\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.5,
+        "lastSeen": 4.167,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          2.5,
+          4.167
+        ]
+      },
+      {
+        "selector": "div.s2-meta > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-two.html",
+        "bbox": {
+          "x": 765.09,
+          "y": 346,
+          "width": 172.91,
+          "height": 25
+        },
+        "time": 5.833,
+        "rect": {
+          "left": 765.09,
+          "top": 346,
+          "right": 938,
+          "bottom": 371,
+          "width": 172.91,
+          "height": 25
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "JAGA SATU HAL",
+        "message": "<span> \"JAGA SATU HAL\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.833,
+        "lastSeen": 9.167,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.833,
+          7.5,
+          9.167
+        ]
+      },
+      {
+        "selector": "div.s2-chart-label > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-two.html",
+        "bbox": {
+          "x": 747.59,
+          "y": 990,
+          "width": 190.41,
+          "height": 22
+        },
+        "time": 7.5,
+        "rect": {
+          "left": 747.59,
+          "top": 990,
+          "right": 938,
+          "bottom": 1012,
+          "width": 190.41,
+          "height": 22
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "PROGRES BERTAHAP",
+        "message": "<span> \"PROGRES BERTAHAP\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.5,
+        "lastSeen": 9.167,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          7.5,
+          9.167
+        ]
+      },
+      {
+        "selector": "div.s2-xlabels > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-two.html",
+        "bbox": {
+          "x": 242,
+          "y": 1237,
+          "width": 20.48,
+          "height": 21
+        },
+        "time": 7.5,
+        "rect": {
+          "left": 242,
+          "top": 1237,
+          "right": 262.48,
+          "bottom": 1258,
+          "width": 20.48,
+          "height": 21
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "05",
+        "message": "<span> \"05\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.5,
+        "lastSeen": 9.167,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          7.5,
+          9.167
+        ]
+      },
+      {
+        "selector": "div.s2-xlabels > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-two.html",
+        "bbox": {
+          "x": 385.88,
+          "y": 1237,
+          "width": 20.48,
+          "height": 21
+        },
+        "time": 7.5,
+        "rect": {
+          "left": 385.88,
+          "top": 1237,
+          "right": 406.36,
+          "bottom": 1258,
+          "width": 20.48,
+          "height": 21
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "10",
+        "message": "<span> \"10\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.5,
+        "lastSeen": 9.167,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          7.5,
+          9.167
+        ]
+      },
+      {
+        "selector": "div.s2-xlabels > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-two.html",
+        "bbox": {
+          "x": 529.77,
+          "y": 1237,
+          "width": 20.48,
+          "height": 21
+        },
+        "time": 7.5,
+        "rect": {
+          "left": 529.77,
+          "top": 1237,
+          "right": 550.25,
+          "bottom": 1258,
+          "width": 20.48,
+          "height": 21
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "15",
+        "message": "<span> \"15\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.5,
+        "lastSeen": 9.167,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          7.5,
+          9.167
+        ]
+      },
+      {
+        "selector": "div.s2-xlabels > span:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-two.html",
+        "bbox": {
+          "x": 673.64,
+          "y": 1237,
+          "width": 20.49,
+          "height": 21
+        },
+        "time": 7.5,
+        "rect": {
+          "left": 673.64,
+          "top": 1237,
+          "right": 694.13,
+          "bottom": 1258,
+          "width": 20.49,
+          "height": 21
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "20",
+        "message": "<span> \"20\" is outside the safe area: Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.5,
+        "lastSeen": 9.167,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          7.5,
+          9.167
+        ]
+      },
+      {
+        "selector": "div.s2-xlabels > span:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-two.html",
+        "bbox": {
+          "x": 817.52,
+          "y": 1237,
+          "width": 20.48,
+          "height": 21
+        },
+        "time": 7.5,
+        "rect": {
+          "left": 817.52,
+          "top": 1237,
+          "right": 838,
+          "bottom": 1258,
+          "width": 20.48,
+          "height": 21
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "25",
+        "message": "<span> \"25\" is outside the safe area: TikTok (right edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.5,
+        "lastSeen": 9.167,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          7.5,
+          9.167
+        ]
+      },
+      {
+        "selector": "div.s3-meta > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-three.html",
+        "bbox": {
+          "x": 698.59,
+          "y": 354,
+          "width": 239.41,
+          "height": 25
+        },
+        "time": 10.833,
+        "rect": {
+          "left": 698.59,
+          "top": 354,
+          "right": 938,
+          "bottom": 379,
+          "width": 239.41,
+          "height": 25
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "LANGKAH BERIKUTNYA",
+        "message": "<span> \"LANGKAH BERIKUTNYA\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.833,
+        "lastSeen": 14.167,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          10.833,
+          12.5,
+          14.167
+        ]
+      }
+    ],
+    "duration": 15,
+    "samples": [
+      0.833,
+      2.5,
+      4.167,
+      5.833,
+      7.5,
+      9.167,
+      10.833,
+      12.5,
+      14.167
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 16,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.833,
+      4.167,
+      7.5,
+      10.833,
+      14.167
+    ],
+    "checked": 36,
+    "passed": 36
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements stay under it for 0.5 s or more, the smallest \"RITME KECIL, DAMPAK BESAR\" at 18 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "RITME KECIL, DAMPAK BESAR",
+        "selector": "span.note",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-one.html",
+        "bbox": {
+          "x": 142,
+          "y": 1178.5,
+          "width": 314.45,
+          "height": 21
+        },
+        "time": 1.25,
+        "times": [
+          0.5,
+          0.5,
+          1.25,
+          1.25
+        ],
+        "fontPx": 18,
+        "floorPx": 28,
+        "seconds": 3.75,
+        "elements": [
+          {
+            "selector": "span.note",
+            "text": "RITME KECIL, DAMPAK BESAR",
+            "fontPx": 18,
+            "time": 1.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "div.s1-meta > span:nth-of-type(1)",
+            "text": "FOKUS / 01",
+            "fontPx": 20,
+            "time": 0.5,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s1-foot > span:nth-of-type(2)",
+            "text": "01 — 03",
+            "fontPx": 20,
+            "time": 1.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "div.s1-meta > span:nth-of-type(2)",
+            "text": "KEBIASAAN HARIAN",
+            "fontPx": 22,
+            "time": 0.5,
+            "seconds": 4.5
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 11 text elements stay under it for 0.5 s or more, the smallest \"05\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "05",
+        "selector": "div.s2-xlabels > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-two.html",
+        "bbox": {
+          "x": 242,
+          "y": 1237,
+          "width": 20.48,
+          "height": 21
+        },
+        "time": 7.25,
+        "times": [
+          5.25,
+          5.25,
+          6.25,
+          6.25,
+          6.375,
+          6.375,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 2.75,
+        "elements": [
+          {
+            "selector": "div.s2-xlabels > span:nth-of-type(1)",
+            "text": "05",
+            "fontPx": 16,
+            "time": 7.25,
+            "seconds": 2.75
+          },
+          {
+            "selector": "div.s2-xlabels > span:nth-of-type(2)",
+            "text": "10",
+            "fontPx": 16,
+            "time": 7.25,
+            "seconds": 2.75
+          },
+          {
+            "selector": "div.s2-xlabels > span:nth-of-type(3)",
+            "text": "15",
+            "fontPx": 16,
+            "time": 7.25,
+            "seconds": 2.75
+          },
+          {
+            "selector": "div.s2-xlabels > span:nth-of-type(4)",
+            "text": "20",
+            "fontPx": 16,
+            "time": 7.25,
+            "seconds": 2.75
+          },
+          {
+            "selector": "div.s2-xlabels > span:nth-of-type(5)",
+            "text": "25",
+            "fontPx": 16,
+            "time": 7.25,
+            "seconds": 2.75
+          },
+          {
+            "selector": "div.s2-chart-label > span:nth-of-type(1)",
+            "text": "MENIT FOKUS",
+            "fontPx": 17,
+            "time": 6.375,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-chart-label > span:nth-of-type(2)",
+            "text": "PROGRES BERTAHAP",
+            "fontPx": 17,
+            "time": 6.375,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-meta > span:nth-of-type(1)",
+            "text": "FOKUS / 02",
+            "fontPx": 19,
+            "time": 5.25,
+            "seconds": 4.75
+          },
+          {
+            "selector": "div.s2-meta > span:nth-of-type(2)",
+            "text": "JAGA SATU HAL",
+            "fontPx": 19,
+            "time": 5.25,
+            "seconds": 4.75
+          },
+          {
+            "selector": "div.s2-timer-label",
+            "text": "25:00",
+            "fontPx": 24,
+            "time": 6.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "div.s2-timer-label > span:nth-of-type(1)",
+            "text": "/ FOKUS PENUH",
+            "fontPx": 24,
+            "time": 6.25,
+            "seconds": 3.75
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"PENUTUP / 03\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "PENUTUP / 03",
+        "selector": "div.s3-meta > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/scene-three.html",
+        "bbox": {
+          "x": 137.28,
+          "y": 354,
+          "width": 159.61,
+          "height": 25
+        },
+        "time": 10.5,
+        "times": [
+          10.5,
+          10.5,
+          11.375
+        ],
+        "fontPx": 19,
+        "floorPx": 28,
+        "seconds": 4.5,
+        "elements": [
+          {
+            "selector": "div.s3-meta > span:nth-of-type(1)",
+            "text": "PENUTUP / 03",
+            "fontPx": 19,
+            "time": 10.5,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s3-meta > span:nth-of-type(2)",
+            "text": "LANGKAH BERIKUTNYA",
+            "fontPx": 19,
+            "time": 10.5,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s3-subtitle",
+            "text": "Konsistensi dimulai dari hal sederhana.",
+            "fontPx": 24,
+            "time": 11.375,
+            "seconds": 3.625
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 120
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

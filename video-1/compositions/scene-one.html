@@ -1,0 +1,191 @@
+<!doctype html>
+<html
+  lang="id"
+  data-composition-id="scene-one"
+  data-composition-duration="5"
+  data-composition-variables='[
+    { "id": "lineOne", "type": "string", "label": "Judul baris 1", "default": "3 Kebiasaan" },
+    { "id": "lineTwo", "type": "string", "label": "Judul baris 2", "default": "Kecil yang" },
+    { "id": "lineThree", "type": "string", "label": "Judul baris 3", "default": "Mengubah" },
+    { "id": "lineFour", "type": "string", "label": "Judul baris 4", "default": "Fokusmu" }
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        #root {
+          position: absolute;
+          inset: 0;
+          overflow: hidden;
+          background: #0b1010;
+          color: #f0f1e9;
+          font-family: Inter, sans-serif;
+        }
+
+        .s1-bg {
+          position: absolute;
+          inset: 0;
+          background:
+            radial-gradient(ellipse at 82% 24%, rgba(108, 139, 94, 0.13), transparent 38%),
+            linear-gradient(155deg, #0b1010 8%, #0c1212 58%, #101614 100%);
+        }
+
+        .s1-geometry {
+          position: absolute;
+          inset: 0;
+          width: 100%;
+          height: 100%;
+        }
+
+        .s1-geometry line,
+        .s1-geometry circle,
+        .s1-geometry rect {
+          fill: none;
+          stroke: rgba(205, 225, 203, 0.26);
+          stroke-width: 1.5;
+          vector-effect: non-scaling-stroke;
+        }
+
+        .s1-geometry .accent-line {
+          stroke: #c4ee83;
+          stroke-width: 2;
+        }
+
+        .s1-meta,
+        .s1-foot {
+          position: absolute;
+          left: 128px;
+          width: 744px;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          color: #a4b0a9;
+          font-size: 28px;
+          letter-spacing: 0.14em;
+          text-transform: uppercase;
+        }
+
+        .s1-meta {
+          top: 354px;
+        }
+
+        .s1-meta .index,
+        .s1-foot .index {
+          color: #c4ee83;
+          font-family: "JetBrains Mono", monospace;
+          font-size: 28px;
+        }
+
+        .s1-title {
+          position: absolute;
+          top: 470px;
+          left: 128px;
+          width: 744px;
+          margin: 0;
+          color: #f0f1e9;
+          font-size: 98px;
+          font-weight: 700;
+          line-height: 1.12;
+          letter-spacing: -0.065em;
+        }
+
+        .s1-line {
+          display: block;
+          white-space: nowrap;
+        }
+
+        .s1-line:last-child {
+          color: #c4ee83;
+        }
+
+        .s1-foot {
+          top: 1176px;
+          width: 650px;
+          color: #75827d;
+          font-size: 28px;
+          letter-spacing: 0.12em;
+        }
+
+        .s1-foot .note {
+          color: #a4b0a9;
+        }
+      </style>
+
+      <div id="root" data-composition-id="scene-one" data-width="1080" data-height="1920" data-duration="5">
+        <div id="s1-background" class="clip" data-start="0" data-duration="5" data-track-index="0">
+          <div class="s1-bg"></div>
+        </div>
+
+        <svg
+          id="s1-geometry-clip"
+          class="s1-geometry clip"
+          viewBox="0 0 1080 1920"
+          aria-hidden="true"
+          data-start="0"
+          data-duration="5"
+          data-track-index="1"
+        >
+          <line id="s1-top-rule" x1="142" y1="314" x2="938" y2="314" stroke-dasharray="796" stroke-dashoffset="796" />
+          <line id="s1-side-rule" x1="898" y1="462" x2="898" y2="1084" stroke-dasharray="622" stroke-dashoffset="622" />
+          <line id="s1-accent-rule" class="accent-line" x1="142" y1="1108" x2="368" y2="1108" stroke-dasharray="226" stroke-dashoffset="226" />
+          <circle id="s1-orbit" cx="898" cy="1114" r="44" stroke-dasharray="277" stroke-dashoffset="277" />
+          <rect id="s1-frame" x="118" y="426" width="820" height="706" rx="2" stroke-dasharray="3052" stroke-dashoffset="3052" />
+        </svg>
+
+        <div id="s1-meta-clip" class="clip" data-start="0" data-duration="5" data-track-index="2">
+          <div class="s1-meta">
+            <span class="index">FOKUS / 01</span>
+            <span>KEBIASAAN HARIAN</span>
+          </div>
+        </div>
+
+        <div id="s1-title-clip" class="clip" data-start="0" data-duration="5" data-track-index="3">
+          <h1 class="s1-title" aria-label="3 Kebiasaan Kecil yang Mengubah Fokusmu">
+            <span id="s1-line-one" class="s1-line" data-var-text="lineOne">3 Kebiasaan</span>
+            <span id="s1-line-two" class="s1-line" data-var-text="lineTwo">Kecil yang</span>
+            <span id="s1-line-three" class="s1-line" data-var-text="lineThree">Mengubah</span>
+            <span id="s1-line-four" class="s1-line" data-var-text="lineFour">Fokusmu</span>
+          </h1>
+        </div>
+
+        <div id="s1-foot-clip" class="clip" data-start="0" data-duration="5" data-track-index="4">
+          <div class="s1-foot">
+            <span class="note">RITME KECIL, DAMPAK BESAR</span>
+            <span class="index">01 — 03</span>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        const tl = gsap.timeline({ paused: true });
+
+        tl.fromTo("#s1-top-rule", { strokeDashoffset: 796 }, { strokeDashoffset: 0, duration: 0.75, ease: "power2.out" }, 0.12);
+        tl.fromTo("#s1-side-rule", { strokeDashoffset: 622 }, { strokeDashoffset: 0, duration: 1.15, ease: "power2.out" }, 0.3);
+        tl.fromTo("#s1-accent-rule", { strokeDashoffset: 226 }, { strokeDashoffset: 0, duration: 0.6, ease: "power3.out" }, 0.8);
+        tl.fromTo("#s1-orbit", { strokeDashoffset: 277, opacity: 0 }, { strokeDashoffset: 0, opacity: 1, duration: 1.05, ease: "power2.out" }, 0.55);
+        tl.fromTo("#s1-frame", { strokeDashoffset: 3052, opacity: 0.3 }, { strokeDashoffset: 0, opacity: 1, duration: 1.5, ease: "power2.out" }, 0.35);
+
+        tl.fromTo("#s1-line-one", { opacity: 0.82 }, { opacity: 1, duration: 0.24, ease: "power2.out" }, 0);
+        ["#s1-line-two", "#s1-line-three", "#s1-line-four"].forEach((selector, index) => {
+          tl.fromTo(
+            selector,
+            { y: 66, opacity: 0, filter: "blur(10px)" },
+            { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.56, ease: "power4.out" },
+            0.18 + index * 0.17,
+          );
+        });
+
+        tl.fromTo("#s1-meta-clip > div", { opacity: 0, x: -18 }, { opacity: 1, x: 0, duration: 0.42, ease: "power3.out" }, 0.32);
+        tl.fromTo("#s1-foot-clip > div", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, 1.05);
+        tl.to(["#s1-title-clip > h1", "#s1-meta-clip > div", "#s1-foot-clip > div", "#s1-geometry-clip"], { opacity: 0, duration: 0.18, ease: "power2.in" }, 4.82);
+
+        window.__timelines = window.__timelines || {};
+        window.__timelines["scene-one"] = tl;
+        tl.seek(0);
+      </script>
+    </template>
+  </body>
+</html>

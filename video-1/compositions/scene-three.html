@@ -1,0 +1,173 @@
+<!doctype html>
+<html
+  lang="id"
+  data-composition-id="scene-three"
+  data-composition-duration="5"
+  data-composition-variables='[
+    { "id": "closingLineOne", "type": "string", "label": "Kalimat penutup baris 1", "default": "Mulai dari satu" },
+    { "id": "closingLineTwo", "type": "string", "label": "Kalimat penutup baris 2", "default": "langkah hari ini" }
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <template>
+      <style>
+        #root {
+          position: absolute;
+          inset: 0;
+          overflow: hidden;
+          background: #0b1010;
+          color: #f0f1e9;
+          font-family: Inter, sans-serif;
+        }
+
+        .s3-bg {
+          position: absolute;
+          inset: 0;
+          background: linear-gradient(145deg, #0b1010 10%, #0d1311 59%, #111710 100%);
+        }
+
+        .s3-glow {
+          position: absolute;
+          left: 104px;
+          top: 440px;
+          width: 872px;
+          height: 800px;
+          border-radius: 50%;
+          background: radial-gradient(ellipse, rgba(173, 221, 122, 0.2) 0%, rgba(121, 164, 99, 0.09) 37%, rgba(11, 16, 16, 0) 72%);
+          opacity: 0;
+          transform-origin: 50% 50%;
+        }
+
+        .s3-lines {
+          position: absolute;
+          inset: 0;
+          width: 100%;
+          height: 100%;
+        }
+
+        .s3-lines line {
+          fill: none;
+          stroke: rgba(205, 225, 203, 0.26);
+          stroke-width: 1.5;
+          vector-effect: non-scaling-stroke;
+        }
+
+        .s3-lines .accent {
+          stroke: #c4ee83;
+          stroke-width: 2;
+        }
+
+        .s3-meta {
+          position: absolute;
+          top: 354px;
+          left: 128px;
+          width: 744px;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          color: #a4b0a9;
+          font-family: "JetBrains Mono", monospace;
+          font-size: 28px;
+          letter-spacing: 0.1em;
+          text-transform: uppercase;
+        }
+
+        .s3-meta .index {
+          color: #c4ee83;
+        }
+
+        .s3-title {
+          position: absolute;
+          top: 582px;
+          left: 128px;
+          width: 744px;
+          margin: 0;
+          color: #f0f1e9;
+          font-size: 88px;
+          font-weight: 700;
+          line-height: 1.13;
+          letter-spacing: -0.065em;
+        }
+
+        .s3-title span {
+          display: block;
+          white-space: nowrap;
+        }
+
+        .s3-title span:last-child {
+          color: #c4ee83;
+        }
+
+        .s3-subtitle {
+          position: absolute;
+          top: 880px;
+          left: 128px;
+          width: 744px;
+          color: #9ba8a2;
+          font-size: 28px;
+          letter-spacing: 0.03em;
+        }
+      </style>
+
+      <div id="root" data-composition-id="scene-three" data-width="1080" data-height="1920" data-duration="5">
+        <div id="s3-background" class="clip" data-start="0" data-duration="5" data-track-index="0">
+          <div class="s3-bg"></div>
+        </div>
+
+        <div id="s3-glow-clip" class="clip" data-start="0" data-duration="5" data-track-index="1">
+          <div id="s3-glow" class="s3-glow"></div>
+        </div>
+
+        <svg
+          id="s3-lines-clip"
+          class="s3-lines clip"
+          viewBox="0 0 1080 1920"
+          aria-hidden="true"
+          data-start="0"
+          data-duration="5"
+          data-track-index="2"
+        >
+          <line id="s3-top-line" x1="142" y1="314" x2="938" y2="314" stroke-dasharray="796" stroke-dashoffset="796" />
+          <line id="s3-bottom-line" class="accent" x1="142" y1="1024" x2="510" y2="1024" stroke-dasharray="368" stroke-dashoffset="368" />
+        </svg>
+
+        <div id="s3-meta-clip" class="clip" data-start="0" data-duration="5" data-track-index="3">
+          <div class="s3-meta">
+            <span class="index">PENUTUP / 03</span>
+            <span>LANGKAH BERIKUTNYA</span>
+          </div>
+        </div>
+
+        <div id="s3-title-clip" class="clip" data-start="0" data-duration="5" data-track-index="4">
+          <h1 class="s3-title" aria-label="Mulai dari satu langkah hari ini">
+            <span id="s3-line-one" data-var-text="closingLineOne">Mulai dari satu</span>
+            <span id="s3-line-two" data-var-text="closingLineTwo">langkah hari ini</span>
+          </h1>
+        </div>
+
+        <div id="s3-subtitle-clip" class="clip" data-start="0" data-duration="5" data-track-index="5">
+          <div class="s3-subtitle">Konsistensi dimulai dari hal sederhana.</div>
+        </div>
+      </div>
+
+      <script>
+        const tl = gsap.timeline({ paused: true });
+
+        tl.fromTo("#s3-glow", { opacity: 0, scale: 0.82 }, { opacity: 1, scale: 1.08, duration: 1.4, ease: "power2.out" }, 0);
+        tl.fromTo("#s3-top-line", { strokeDashoffset: 796 }, { strokeDashoffset: 0, duration: 0.78, ease: "power2.out" }, 0);
+        tl.fromTo("#s3-bottom-line", { strokeDashoffset: 368 }, { strokeDashoffset: 0, duration: 0.72, ease: "power3.out" }, 0.48);
+        tl.fromTo("#s3-meta-clip > div", { opacity: 0, x: -14 }, { opacity: 1, x: 0, duration: 0.42, ease: "power3.out" }, 0.04);
+        tl.fromTo("#s3-line-one", { y: 50, opacity: 0, filter: "blur(9px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.72, ease: "power4.out" }, 0.12);
+        tl.fromTo("#s3-line-two", { y: 50, opacity: 0, filter: "blur(9px)" }, { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.74, ease: "power4.out" }, 0.34);
+        tl.fromTo("#s3-subtitle-clip > div", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.82);
+
+        window.__timelines = window.__timelines || {};
+        window.__timelines["scene-three"] = tl;
+        tl.seek(0);
+      </script>
+    </template>
+  </body>
+</html>
